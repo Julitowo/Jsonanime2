@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Dragon Ball",
+    "release_date": "1986",
+    "author": "Akira Toriyama",
+    "total_episodes": 153,
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "popularity_ranking": 1,
+    "rating_stars": 5,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/7f6e3a4c8c6b7b7b7b7b7b7b7b7b7b7b.jpg"
+  },
+  {
+    "name": "One Piece",
+    "release_date": "1999",
+    "author": "Eiichiro Oda",
+    "total_episodes": 1100,
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "popularity_ranking": 2,
+    "rating_stars": 5,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f.jpg"
+  },
+  {
+    "name": "Naruto",
+    "release_date": "2002",
+    "author": "Masashi Kishimoto",
+    "total_episodes": 220,
+    "genres": ["Action", "Adventure", "Shounen"],
+    "popularity_ranking": 3,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/naruto-poster.jpg"
+  },
+  {
+    "name": "Attack on Titan",
+    "release_date": "2013",
+    "author": "Hajime Isayama",
+    "total_episodes": 94,
+    "genres": ["Action", "Drama", "Fantasy"],
+    "popularity_ranking": 4,
+    "rating_stars": 5,
+    "image_url": "https://www.netflix.com/tudum/top10/images/attack-on-titan-poster.jpg"
+  },
+  {
+    "name": "Death Note",
+    "release_date": "2006",
+    "author": "Tsugumi Ohba",
+    "total_episodes": 37,
+    "genres": ["Mystery", "Psychological", "Thriller"],
+    "popularity_ranking": 5,
+    "rating_stars": 5,
+    "image_url": "https://www.netflix.com/tudum/top10/images/death-note-poster.jpg"
+  },
+  {
+    "name": "Fullmetal Alchemist: Brotherhood",
+    "release_date": "2009",
+    "author": "Hiromu Arakawa",
+    "total_episodes": 64,
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "popularity_ranking": 6,
+    "rating_stars": 5,
+    "image_url": "https://www.netflix.com/tudum/top10/images/fullmetal-alchemist-brotherhood-poster.jpg"
+  },
+  {
+    "name": "Neon Genesis Evangelion",
+    "release_date": "1995",
+    "author": "Hideaki Anno",
+    "total_episodes": 26,
+    "genres": ["Mecha", "Psychological", "Drama"],
+    "popularity_ranking": 7,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/neon-genesis-evangelion-poster.jpg"
+  },
+  {
+    "name": "Demon Slayer: Kimetsu no Yaiba",
+    "release_date": "2019",
+    "author": "Koyoharu Gotouge",
+    "total_episodes": 55,
+    "genres": ["Action", "Fantasy", "Shounen"],
+    "popularity_ranking": 8,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f.jpg"
+  },
+  {
+    "name": "Hunter x Hunter",
+    "release_date": "2011",
+    "author": "Yoshihiro Togashi",
+    "total_episodes": 148,
+    "genres": ["Action", "Adventure", "Shounen"],
+    "popularity_ranking": 9,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f.jpg"
+  },
+  {
+    "name": "Steins;Gate",
+    "release_date": "2011",
+    "author": "5pb./Nitroplus",
+    "total_episodes": 24,
+    "genres": ["Sci-Fi", "Thriller", "Drama"],
+    "popularity_ranking": 10,
+    "rating_stars": 5,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f.jpg"
+  },
+  {
+    "name": "Cowboy Bebop",
+    "release_date": "1998",
+    "author": "Shinichiro Watanabe",
+    "total_episodes": 26,
+    "genres": ["Action", "Sci-Fi", "Western"],
+    "popularity_ranking": 11,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f.jpg"
+  },
+  {
+    "name": "Sailor Moon",
+    "release_date": "1992",
+    "author": "Naoko Takeuchi",
+    "total_episodes": 200,
+    "genres": ["Magical Girl", "Romance", "Fantasy"],
+    "popularity_ranking": 12,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/sailor-moon-poster.jpg"
+  },
+  {
+    "name": "Pokémon",
+    "release_date": "1997",
+    "author": "Satoshi Tajiri",
+    "total_episodes": 1234,
+    "genres": ["Adventure", "Fantasy", "Action"],
+    "popularity_ranking": 13,
+    "rating_stars": 3,
+    "image_url": "https://www.netflix.com/tudum/top10/images/pokemon-poster.jpg"
+  },
+  {
+    "name": "Yu Yu Hakusho",
+    "release_date": "1992",
+    "author": "Yoshihiro Togashi",
+    "total_episodes": 112,
+    "genres": ["Action", "Supernatural", "Shounen"],
+    "popularity_ranking": 14,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f.jpg"
+  },
+  {
+    "name": "Captain Tsubasa",
+    "release_date": "1983",
+    "author": "Yoichi Takahashi",
+    "total_episodes": 128,
+    "genres": ["Sports", "Drama", "Shounen"],
+    "popularity_ranking": 15,
+    "rating_stars": 3,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f.jpg"
+  },
+  {
+    "name": "Bleach",
+    "release_date": "2004",
+    "author": "Tite Kubo",
+    "total_episodes": 366,
+    "genres": ["Action", "Supernatural", "Shounen"],
+    "popularity_ranking": 16,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/bleach-poster.jpg"
+  },
+  {
+    "name": "My Hero Academia",
+    "release_date": "2016",
+    "author": "Kohei Horikoshi",
+    "total_episodes": 159,
+    "genres": ["Action", "Superhero", "Shounen"],
+    "popularity_ranking": 17,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f.jpg"
+  },
+  {
+    "name": "JoJo's Bizarre Adventure",
+    "release_date": "2012",
+    "author": "Hirohiko Araki",
+    "total_episodes": 190,
+    "genres": ["Action", "Adventure", "Supernatural"],
+    "popularity_ranking": 18,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/jojos-bizarre-adventure-poster.jpg"
+  },
+  {
+    "name": "Gintama",
+    "release_date": "2006",
+    "author": "Hideaki Sorachi",
+    "total_episodes": 367,
+    "genres": ["Comedy", "Action", "Sci-Fi"],
+    "popularity_ranking": 19,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f.jpg"
+  },
+  {
+    "name": "Rurouni Kenshin",
+    "release_date": "1996",
+    "author": "Nobuhiro Watsuki",
+    "total_episodes": 94,
+    "genres": ["Action", "Historical", "Samurai"],
+    "popularity_ranking": 20,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f.jpg"
+  },
+  {
+    "name": "Code Geass",
+    "release_date": "2006",
+    "author": "Gorō Taniguchi",
+    "total_episodes": 50,
+    "genres": ["Mecha", "Drama", "Sci-Fi"],
+    "popularity_ranking": 21,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/code-geass-poster.jpg"
+  },
+  {
+    "name": "Haikyuu!!",
+    "release_date": "2014",
+    "author": "Haruichi Furudate",
+    "total_episodes": 85,
+    "genres": ["Sports", "Drama", "Shounen"],
+    "popularity_ranking": 22,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f.jpg"
+  },
+  {
+    "name": "Spy x Family",
+    "release_date": "2022",
+    "author": "Tetsuya Endo",
+    "total_episodes": 37,
+    "genres": ["Comedy", "Action", "Slice of Life"],
+    "popularity_ranking": 23,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/afafafafafafafafafafafafafafafaf.jpg"
+  },
+  {
+    "name": "Clannad",
+    "release_date": "2007",
+    "author": "Key/Visual Arts",
+    "total_episodes": 47,
+    "genres": ["Romance", "Drama", "Slice of Life"],
+    "popularity_ranking": 24,
+    "rating_stars": 4,
+    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/bfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbf.jpg"
+  },
+  {
+    "name": "Perfect Blue",
+    "release_date": "1997",
+    "author": "Satoshi Kon",
+    "total_episodes": 1,
+    "genres": ["Psychological", "Thriller", "Drama"],
+    "popularity_ranking": 25,
+    "rating_stars": 4,
+    "image_url": "https://www.netflix.com/tudum/top10/images/perfect-blue-poster.jpg"
+  }
+]
