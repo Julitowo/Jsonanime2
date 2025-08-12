@@ -7,7 +7,7 @@
     "genres": ["Action", "Adventure", "Fantasy"],
     "popularity_ranking": 1,
     "rating_stars": 5,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/7f6e3a4c8c6b7b7b7b7b7b7b7b7b7b7b.jpg"
+    "image_url": "https://images.cdn1.buscalibre.com/fit-in/360x360/6b/f8/6bf8a5218db76936dc4e98b8d71e83a8.jpg"
   },
   {
     "name": "One Piece",
@@ -17,7 +17,7 @@
     "genres": ["Action", "Adventure", "Fantasy"],
     "popularity_ranking": 2,
     "rating_stars": 5,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f.jpg"
+    "image_url": "https://i.pinimg.com/736x/91/0c/ee/910cee5266c0dd78a442415a20d55504.jpg"
   },
   {
     "name": "Naruto",
@@ -27,7 +27,7 @@
     "genres": ["Action", "Adventure", "Shounen"],
     "popularity_ranking": 3,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/naruto-poster.jpg"
+    "image_url": "https://static.wikia.nocookie.net/naruto/images/b/be/Naruto_Volumen_1.png/revision/latest?cb=20160917231224&path-prefix=es"
   },
   {
     "name": "Attack on Titan",
@@ -37,7 +37,7 @@
     "genres": ["Action", "Drama", "Fantasy"],
     "popularity_ranking": 4,
     "rating_stars": 5,
-    "image_url": "https://www.netflix.com/tudum/top10/images/attack-on-titan-poster.jpg"
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbL9iAiMk3Jm3_W1ilnSTKT4k8A2KnLA3H3Q&s"
   },
   {
     "name": "Death Note",
@@ -47,7 +47,7 @@
     "genres": ["Mystery", "Psychological", "Thriller"],
     "popularity_ranking": 5,
     "rating_stars": 5,
-    "image_url": "https://www.netflix.com/tudum/top10/images/death-note-poster.jpg"
+    "image_url": "https://images.cdn1.buscalibre.com/fit-in/360x360/7b/e0/7be0824af062ba372364545078562afd.jpg"
   },
   {
     "name": "Fullmetal Alchemist: Brotherhood",
@@ -57,7 +57,7 @@
     "genres": ["Action", "Adventure", "Fantasy"],
     "popularity_ranking": 6,
     "rating_stars": 5,
-    "image_url": "https://www.netflix.com/tudum/top10/images/fullmetal-alchemist-brotherhood-poster.jpg"
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/Fullmetal_Alchemist_Brotherhood_key_visual.png/250px-Fullmetal_Alchemist_Brotherhood_key_visual.png"
   },
   {
     "name": "Neon Genesis Evangelion",
@@ -67,7 +67,7 @@
     "genres": ["Mecha", "Psychological", "Drama"],
     "popularity_ranking": 7,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/neon-genesis-evangelion-poster.jpg"
+    "image_url": "https://es.web.img2.acsta.net/pictures/18/12/07/12/40/4530128.jpg"
   },
   {
     "name": "Demon Slayer: Kimetsu no Yaiba",
@@ -77,7 +77,7 @@
     "genres": ["Action", "Fantasy", "Shounen"],
     "popularity_ranking": 8,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f.jpg"
+    "image_url": "https://i.pinimg.com/736x/f8/5d/38/f85d383fe83a69d5febb8b52a7b1a54a.jpg"
   },
   {
     "name": "Hunter x Hunter",
@@ -87,7 +87,7 @@
     "genres": ["Action", "Adventure", "Shounen"],
     "popularity_ranking": 9,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f.jpg"
+    "image_url": "https://static.wikia.nocookie.net/anime-latino/images/1/13/Hunter_x_Hunter_2011.jpg/revision/latest?cb=20140515021030&path-prefix=es"
   },
   {
     "name": "Steins;Gate",
@@ -97,7 +97,7 @@
     "genres": ["Sci-Fi", "Thriller", "Drama"],
     "popularity_ranking": 10,
     "rating_stars": 5,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f.jpg"
+    "image_url": "https://m.media-amazon.com/images/M/MV5BZjI1YjZiMDUtZTI3MC00YTA5LWIzMmMtZmQ0NTZiYWM4NTYwXkEyXkFqcGc@._V1_.jpg"
   },
   {
     "name": "Cowboy Bebop",
@@ -107,7 +107,7 @@
     "genres": ["Action", "Sci-Fi", "Western"],
     "popularity_ranking": 11,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f.jpg"
+    "image_url": "https://static.wikia.nocookie.net/doblaje/images/3/34/Cowboy_Bebop_Poster_Original.png/revision/latest?cb=20220315022317&path-prefix=es"
   },
   {
     "name": "Sailor Moon",
@@ -117,7 +117,7 @@
     "genres": ["Magical Girl", "Romance", "Fantasy"],
     "popularity_ranking": 12,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/sailor-moon-poster.jpg"
+    "image_url": "https://static.wikia.nocookie.net/doblaje/images/0/04/SailorMoonCartel.png/revision/latest?cb=20200912223606&path-prefix=es"
   },
   {
     "name": "Pokémon",
@@ -127,7 +127,7 @@
     "genres": ["Adventure", "Fantasy", "Action"],
     "popularity_ranking": 13,
     "rating_stars": 3,
-    "image_url": "https://www.netflix.com/tudum/top10/images/pokemon-poster.jpg"
+    "image_url": "https://images.cdn2.buscalibre.com/fit-in/360x360/9b/57/9b575523600d3ab5a7db367086180083.jpg"
   },
   {
     "name": "Yu Yu Hakusho",
@@ -137,7 +137,7 @@
     "genres": ["Action", "Supernatural", "Shounen"],
     "popularity_ranking": 14,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f.jpg"
+    "image_url": "https://www.selecta-vision.com/wp-content/uploads/2024/07/yu-yu-hakusho.jpg"
   },
   {
     "name": "Captain Tsubasa",
@@ -147,7 +147,7 @@
     "genres": ["Sports", "Drama", "Shounen"],
     "popularity_ranking": 15,
     "rating_stars": 3,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f.jpg"
+    "image_url": "https://i.pinimg.com/736x/2b/d8/7f/2bd87ff3418b94fa610cba787aa28c70.jpg"
   },
   {
     "name": "Bleach",
@@ -157,7 +157,7 @@
     "genres": ["Action", "Supernatural", "Shounen"],
     "popularity_ranking": 16,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/bleach-poster.jpg"
+    "image_url": "https://i.pinimg.com/736x/8b/3e/9c/8b3e9c7953d6cdc568b288bdf25b4f10.jpg"
   },
   {
     "name": "My Hero Academia",
@@ -167,7 +167,7 @@
     "genres": ["Action", "Superhero", "Shounen"],
     "popularity_ranking": 17,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f.jpg"
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZ3OmqMdlJQoQC_MkQoIeueJJr_tMrAvByQ&s"
   },
   {
     "name": "JoJo's Bizarre Adventure",
@@ -177,7 +177,7 @@
     "genres": ["Action", "Adventure", "Supernatural"],
     "popularity_ranking": 18,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/jojos-bizarre-adventure-poster.jpg"
+    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKput9Tgpw6Z7RFyZVukPOKmPDMPyqYD2VtPOCRdMGO-01IfDlepNAmRYyzUZt4roIma-oCOijLptLs71bsvGzjCfE1mcNCsfJdH2UZAKdj_prl6j-OkA7Y1-BD3B0c9zO-PaU7w/s1600/JojosBA-DiamondIsUnbreakable01-768x1080.jpg"
   },
   {
     "name": "Gintama",
@@ -187,7 +187,7 @@
     "genres": ["Comedy", "Action", "Sci-Fi"],
     "popularity_ranking": 19,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f.jpg"
+    "image_url": "https://static.wikia.nocookie.net/gintama/images/8/83/Gintama_portada_anime.jpg/revision/latest/scale-to-width-down/270?cb=20150123221901&path-prefix=es"
   },
   {
     "name": "Rurouni Kenshin",
@@ -197,7 +197,7 @@
     "genres": ["Action", "Historical", "Samurai"],
     "popularity_ranking": 20,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f.jpg"
+    "image_url": "https://static.wikia.nocookie.net/samuraix/images/d/d2/Samurai_x.jpg/revision/latest/scale-to-width-down/270?cb=20121126183437&path-prefix=es"
   },
   {
     "name": "Code Geass",
@@ -207,7 +207,7 @@
     "genres": ["Mecha", "Drama", "Sci-Fi"],
     "popularity_ranking": 21,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/code-geass-poster.jpg"
+    "image_url": "https://static.wikia.nocookie.net/codegeass/images/a/af/Lelouch_of_the_Rebellion.png/revision/latest?cb=20161217124012&path-prefix=es"
   },
   {
     "name": "Haikyuu!!",
@@ -217,7 +217,7 @@
     "genres": ["Sports", "Drama", "Shounen"],
     "popularity_ranking": 22,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f.jpg"
+    "image_url": "https://static.wikia.nocookie.net/haikyuu/images/8/83/Haikyu%21_To_The_Top_Parte_2.jpg/revision/latest?cb=20200808061706&path-prefix=es"
   },
   {
     "name": "Spy x Family",
@@ -227,7 +227,7 @@
     "genres": ["Comedy", "Action", "Slice of Life"],
     "popularity_ranking": 23,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/afafafafafafafafafafafafafafafaf.jpg"
+    "image_url": "https://es.web.img3.acsta.net/pictures/21/11/22/10/54/0321052.jpg"
   },
   {
     "name": "Clannad",
@@ -237,7 +237,7 @@
     "genres": ["Romance", "Drama", "Slice of Life"],
     "popularity_ranking": 24,
     "rating_stars": 4,
-    "image_url": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/bfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbf.jpg"
+    "image_url": "https://static.wikia.nocookie.net/animeworld/images/0/05/CI_4041.jpg/revision/latest?cb=20110325022735&path-prefix=es"
   },
   {
     "name": "Perfect Blue",
@@ -247,6 +247,6 @@
     "genres": ["Psychological", "Thriller", "Drama"],
     "popularity_ranking": 25,
     "rating_stars": 4,
-    "image_url": "https://www.netflix.com/tudum/top10/images/perfect-blue-poster.jpg"
+    "image_url": "https://m.media-amazon.com/images/M/MV5BMzAwNDIzMzEtZDZkNC00ZDQ4LTk3ZDMtZjVhMTU2YzgzZTZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
   }
 ]
